@@ -1,32 +1,47 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Agenda de Contatos</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contatos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <h1>Agenda de Contatos</h1>
 
-  <form id="form-contato">
-    <input type="text" id="nome" placeholder="Nome" required>
-    <input type="tel" id="telefone" placeholder="Telefone" required>
-    <button type="submit">Cadastrar</button>
-  </form>
+    <main class="container">
+        <h1>Agenda de Contatos</h1>
 
-  <table>
-    <thead>
-      <tr>
-        <th>Nome</th>
-        <th>Telefone</th>
-      </tr>
-    </thead>
-    <tbody id="lista-contatos">
-      <!-- Linhas serão inseridas aqui -->
-    </tbody>
-  </table>
+        <form id="contact-form">
+            <div class="form-group">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" placeholder="Digite o nome do contato" required>
+            </div>
+            <div class="form-group">
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" placeholder="(XX) XXXXX-XXXX" required maxlength="15">
+            </div>
+            <button type="submit">Cadastrar</button>
+        </form>
 
-  <script src="script.js"></script>
+        <hr>
+
+        <h2>Contatos Salvos</h2>
+        
+        <table id="contact-table">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Telefone</th>
+                </tr>
+            </thead>
+            <tbody id="contact-body">
+            </tbody>
+        </table>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
